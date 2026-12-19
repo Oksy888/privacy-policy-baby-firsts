@@ -1,117 +1,120 @@
-<!DOCTYPE html>
-<html lang="uk">
+<!doctype html>
+<html lang="en">
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
-  <title>Privacy Policy</title>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>My Baby Firsts · Privacy Policy / Політика конфіденційності</title>
+  <meta name="description" content="How My Baby Firsts handles family data. Як My Baby Firsts обробляє дані родини.">
   <style>
-    body {
-      font-family: Arial, sans-serif;
-      line-height: 1.6;
-      max-width: 900px;
-      margin: 40px auto;
-      padding: 20px;
-      color: #333;
-    }
-    h1, h2 {
-      color: #A26C76;
-    }
-    hr {
-      margin: 40px 0;
-    }
+    * { box-sizing: border-box }
+    html { scroll-padding-top: 1.5rem }
+    body { margin: 0; background: #fffbf7; color: #352c34; font: 1.0625rem/1.65 system-ui,sans-serif }
+    main { max-width: 46rem; margin: auto; padding: 2rem clamp(1.2rem,5vw,3rem) 4rem }
+    header, nav { display: flex; align-items: center; flex-wrap: wrap; gap: 1rem }
+    header { justify-content: space-between; padding-bottom: 1.5rem; border-bottom: 1px solid #e4d4d8 }
+    strong { color: #7a3654; font-size: 1.2rem }
+    nav { font-size: 1rem }
+    a { color: #80314f; text-underline-offset: .2em; overflow-wrap: anywhere }
+    a:focus-visible { outline: 3px solid #80314f; outline-offset: 4px }
+    article { margin-top: 3rem }
+    h1 { font: bold clamp(2rem,6vw,3rem)/1.12 Georgia,serif; margin: 0 0 .6rem }
+    h2 { font-size: 1.2rem; line-height: 1.35; margin: 1.8rem 0 .5rem }
+    p { margin: 0 0 1rem }
+    time { color: #705967; font-size: .94rem }
+    aside { margin-top: 2rem; background: #f6e9ed; border-radius: 1rem; padding: 1.2rem }
+    aside h2 { margin-top: 0 }
+    aside p:last-child { margin-bottom: 0 }
+    @media print { nav, .back { display: none } article + article { break-before: page } }
   </style>
 </head>
 <body>
+<main>
+  <header id="top">
+    <strong>My Baby Firsts</strong>
+    <nav aria-label="Language / Мова">
+      <a href="#en" lang="en">English</a>
+      <a href="#uk" lang="uk">Українська</a>
+    </nav>
+  </header>
+  <article id="en" lang="en">
+    <h1>Privacy Policy</h1>
+    <p><time datetime="2026-12-19">Last updated 19 December 2026</time></p>
+    <p>My Baby Firsts is a family journal for adult parents, guardians and authorized caregivers. This policy explains how we, the developer of My Baby Firsts, handle your information and the information you enter about children.</p>
+    <aside>
+      <h2>Where your memories go</h2>
+      <p>Your journal uses both device storage and cloud storage. When you have a connection, the app can automatically sync your entries, photos and videos to your account. Turning off automatic saving to your gallery only stops extra gallery copies.</p>
+      <p><a href="#delete-en">How to delete your account and data</a></p>
+    </aside>
 
-<h1>Privacy Policy / Політика конфіденційності</h1>
-<p>Last updated: April 2026</p>
+    <h2>What we process and why</h2>
+    <p><b>Your account.</b> We use an account ID, email address, session information and, when available, your display name and profile picture to sign you in, identify your journal and keep it separate from other accounts.</p>
+    <p><b>Child profiles.</b> You enter a name and date of birth and can add a photo. We use these details to organize memories by child and show the child’s age at each milestone. Children do not sign up directly. Only enter information about a child if you are authorized to do so.</p>
+    <p><b>Journal entries.</b> We process the text, dates, badges, photos, videos and recorded sound you add. The app may read a selected file’s name or metadata to suggest a capture date. Uploaded files may retain embedded metadata. Review sensitive details before adding a file.</p>
+    <p><b>Preferences and technical data.</b> Your device stores settings such as language, theme and reminders. Our servers and sign-in providers may process IP addresses, request times, device information, request paths and errors to deliver the service, protect accounts and diagnose problems. If you email us, we use your address and message to respond.</p>
 
-<!-- ================= EN ================= -->
-<h2>🇬🇧 English Version</h2>
+    <h2>Choices on your device</h2>
+    <p>On Android, you can select photos and videos through the system picker without granting broad library access. On iOS, the app may request library access to look up capture dates or save media. The camera and microphone are used for recording. Older Android versions may ask for storage access when saving a copy.</p>
+    <p>Optional milestone reminders are scheduled on your device using recent journal activity. You can change reminders and automatic gallery saving in <b>Profile</b>, and manage device permissions in system settings. Revoking a permission does not erase earlier uploads.</p>
 
-<h3>1. Information We Collect</h3>
-<ul>
-  <li><strong>Account Information:</strong> Email address (Google Sign-In or email/password)</li>
-  <li><strong>User Content:</strong Photos, videos, and milestone data</li>
-  <li><strong>Device & Usage Data:</strong> App interactions, crashes, analytics data (via Firebase)</li>
-</ul>
+    <h2>Who processes your data</h2>
+    <p><a href="https://clerk.com/legal/privacy">Clerk</a> manages authentication and sessions. If you choose Google sign-in, <a href="https://policies.google.com/privacy">Google</a> also processes the sign-in and shares the authorized account details with Clerk.</p>
+    <p>Our application server, database and file hosting providers process journal data and media to store, synchronize and retrieve them. Depending on the server configuration, media storage uses Cloudflare R2 or a MinIO server. Service providers may process information outside your country.</p>
+    <p>We do not sell your personal data. We may disclose information when required by law. Copies you save to your phone may be backed up by your own photo service according to your settings.</p>
 
-<h3>2. How We Store Data</h3>
-<p>Your personal content (photos, videos, milestones) is stored locally on your device (SQLite and device storage).</p>
+    <h2>Storage and protection</h2>
+    <p>The app keeps a local database and media files so you can view entries and queue changes offline. It connects to the app server over HTTPS. The server checks your account before providing journal data and uses time-limited links for cloud media. Anyone with such a link may be able to open it until it expires. Keep links and your device secure.</p>
 
-<h3>3. Third-Party Services</h3>
-<p>We use the following third-party services:</p>
-<ul>
-  <li><strong>Firebase Analytics</strong> – for usage analytics</li>
-  <li><strong>Firebase Cloud Messaging</strong> – for push notifications</li>
-  <li><strong>Google Sign-In</strong> – for authentication</li>
-</ul>
+    <h2 id="delete-en">Retention and deletion</h2>
+    <p>We keep your journal while your account is active unless you delete entries or child profiles earlier. If you make changes offline, reconnect to sync them. Technical logs and backup copies may remain until their scheduled rotation. Information subject to a legal retention requirement may be kept for the required period.</p>
+    <p>To delete your account, open <b>Profile → Delete account</b> and confirm. This removes your sign-in account, child profiles, entries and associated cloud media and clears the account’s local records on that device. Save anything you want to keep first.</p>
+    <p>If you cannot sign in, follow the <a href="https://oksy888.github.io/baby-first-moments-delete-account/">account deletion instructions</a>. We process emailed deletion requests within 30 days. Uninstalling the app alone leaves your cloud account in place. Manage separate gallery copies, backups and local files on other devices independently.</p>
 
-<h3>4. Data Usage</h3>
-<ul>
-  <li>Provide app functionality</li>
-  <li>Improve app performance</li>
-  <li>Send optional push notifications</li>
-</ul>
+    <aside>
+      <h2>Privacy questions and requests</h2>
+      <p>To request access, a copy, correction, restriction or deletion of personal information, or to raise a concern about a child’s data, email the My Baby Firsts developer at <a href="mailto:olarchenko.bb@gmail.com">olarchenko.bb@gmail.com</a>. We may need to verify your identity. Please do not send passwords or private photos.</p>
+    </aside>
+    <p>We will publish changes here with a revised date. See also the <a href="https://oksy888.github.io/privacy-policy-baby-firsts/terms.html#en">Terms of Use</a>.</p>
+  </article>
+  <article id="uk" lang="uk">
+    <h1>Політика конфіденційності</h1>
+    <p><time datetime="2026-12-19">Оновлено 19 грудня 2026 року</time></p>
+    <p>My Baby Firsts — сімейний щоденник для дорослих батьків, законних представників і людей, яким вони довірили догляд за дитиною. Тут ми, розробники My Baby Firsts, пояснюємо, як обробляємо ваші дані й відомості про дітей, які ви додаєте.</p>
+    <aside>
+      <h2>Де зберігаються спогади</h2>
+      <p>Щоденник зберігає дані на пристрої та у хмарі. Коли є інтернет, застосунок може автоматично синхронізувати записи, фото й відео з вашим акаунтом. Якщо вимкнути автозбереження в галерею, застосунок лише перестане створювати додаткові копії в галереї.</p>
+      <p><a href="#delete-uk">Як видалити акаунт і дані</a></p>
+    </aside>
 
-<h3>5. Data Sharing</h3>
-<p>We do not sell your personal data. Some data may be processed by third-party services listed above.</p>
+    <h2>Які дані ми обробляємо й навіщо</h2>
+    <p><b>Акаунт.</b> Для входу й розмежування доступу до щоденників ми використовуємо ідентифікатор акаунта, електронну адресу, дані сеансу та, за наявності, ваше ім’я й фото профілю.</p>
+    <p><b>Профілі дітей.</b> Ви вказуєте ім’я та дату народження дитини й за бажанням додаєте фото. Це допомагає групувати спогади за профілями й показувати вік дитини на момент події. Діти не реєструються самостійно. Додавайте відомості про дитину, лише якщо маєте на це право.</p>
+    <p><b>Записи щоденника.</b> Ми обробляємо додані вами тексти, дати, позначки досягнень, фото, відео й записаний звук. Застосунок може визначати дату зйомки за назвою або метаданими вибраного файлу. У завантажених файлах можуть залишатися вбудовані метадані. Перед додаванням файлу перевірте, чи немає в ньому зайвих приватних відомостей.</p>
+    <p><b>Налаштування й технічні дані.</b> Пристрій зберігає вибрану мову, тему й параметри нагадувань. Для роботи сервісу, захисту акаунтів і пошуку причин збоїв наші сервери та служби входу можуть обробляти IP-адреси, час і шляхи запитів, відомості про пристрій та помилки. Якщо ви пишете нам, ми використовуємо вашу адресу й текст листа, щоб відповісти.</p>
 
-<h3>6. Children's Privacy</h3>
-<p>The app is intended for parents. We do not knowingly collect data from children.</p>
+    <h2>Чим ви можете керувати на пристрої</h2>
+    <p>На Android системний інструмент дає змогу вибрати фото й відео без широкого доступу до галереї. На iOS застосунок може попросити доступ до медіатеки, щоб уточнити дату зйомки або зберегти файл. Камера й мікрофон потрібні для зйомки. На старіших версіях Android для збереження копії може знадобитися дозвіл на доступ до сховища.</p>
+    <p>За вашим бажанням застосунок планує нагадування на самому пристрої, враховуючи останні записи в щоденнику. Нагадування й автозбереження в галерею можна змінити в розділі <b>Профіль</b>, а дозволи — у системних налаштуваннях. Відкликання дозволу не видаляє раніше завантажені файли.</p>
 
-<h3>7. Your Rights</h3>
-<ul>
-  <li>You can delete your data by uninstalling the app</li>
-</ul>
+    <h2>Хто обробляє дані</h2>
+    <p><a href="https://clerk.com/legal/privacy">Clerk</a> забезпечує вхід і керує сеансами. Якщо ви вибираєте вхід через <a href="https://policies.google.com/privacy?hl=uk">Google</a>, цей сервіс також обробляє запит на вхід і передає Clerk дані акаунта, до яких ви надали доступ.</p>
+    <p>Сервер застосунку та постачальники послуг розміщення бази даних і файлів обробляють записи й медіафайли для зберігання, синхронізації та перегляду. Залежно від налаштувань сервера для медіафайлів використовується Cloudflare R2 або сервер MinIO. Постачальники послуг можуть обробляти інформацію за межами вашої країни.</p>
+    <p>Ми не продаємо ваші персональні дані. Ми можемо розкрити інформацію, якщо цього вимагає закон. Ваш фотосервіс може створювати резервні копії файлів із галереї відповідно до ваших налаштувань.</p>
 
-<h3>8. Contact</h3>
-<p>your-email@example.com</p>
+    <h2>Зберігання й захист</h2>
+    <p>Застосунок зберігає локальну базу даних і медіафайли, щоб ви могли переглядати записи й вносити зміни без інтернету. Для зв’язку із сервером застосунок використовує HTTPS. Сервер перевіряє акаунт перед наданням доступу до щоденника та створює тимчасові посилання на хмарні файли. Поки посилання чинне, файл може відкрити кожен, хто його має. Захищайте пристрій і не поширюйте такі посилання.</p>
 
-<hr/>
+    <h2 id="delete-uk">Строки зберігання й видалення</h2>
+    <p>Ми зберігаємо щоденник, поки ваш акаунт активний. Окремі записи чи профілі дітей ви можете видалити раніше. Якщо ви внесли зміни без інтернету, підключіться до мережі для синхронізації. Технічні журнали й резервні копії можуть залишатися до планового оновлення. Якщо закон вимагає зберігати певні відомості, ми можемо зберігати їх протягом установленого строку.</p>
+    <p>Щоб видалити акаунт, відкрийте <b>Профіль → Видалити акаунт</b> і підтвердьте дію. Після успішного видалення зникнуть обліковий запис для входу, профілі дітей, записи й пов’язані хмарні медіафайли. Застосунок також очистить локальні записи акаунта на цьому пристрої. Заздалегідь збережіть потрібні матеріали.</p>
+    <p>Якщо не вдається ввійти, скористайтеся <a href="https://oksy888.github.io/baby-first-moments-delete-account/" hreflang="en">інструкцією з видалення акаунта англійською</a>. Ми обробляємо запити на видалення електронною поштою протягом 30 днів. Видалення застосунку з пристрою залишає хмарний акаунт активним. Копіями в галереї, резервними копіями й локальними файлами на інших пристроях потрібно керувати окремо.</p>
 
-<!-- ================= UA ================= -->
-<h2>🇺🇦 Українська версія</h2>
-
-<h3>1. Які дані ми збираємо</h3>
-<ul>
-  <li><strong>Облікові дані:</strong> Email (Google або пароль)</li>
-  <li><strong>Контент користувача:</strong> Фото, відео, досягнення</li>
-  <li><strong>Аналітика:</strong> Дані використання застосунку (через Firebase)</li>
-</ul>
-
-<h3>2. Де зберігаються дані</h3>
-<p>Ваші фото та дані зберігаються локально на вашому пристрої (SQLite та памʼять телефону).</p>
-
-<h3>3. Сторонні сервіси</h3>
-<ul>
-  <li>Firebase Analytics (аналітика)</li>
-  <li>Firebase Cloud Messaging (push-сповіщення)</li>
-  <li>Google Sign-In (авторизація)</li>
-</ul>
-
-<h3>4. Використання даних</h3>
-<ul>
-  <li>Робота застосунку</li>
-  <li>Покращення функціоналу</li>
-  <li>Push-сповіщення (за згодою)</li>
-</ul>
-
-<h3>5. Передача даних</h3>
-<p>Ми не продаємо ваші дані. Частина даних може оброблятись сторонніми сервісами.</p>
-
-<h3>6. Дані дітей</h3>
-<p>Застосунок призначений для батьків. Ми не збираємо дані дітей напряму.</p>
-
-<h3>7. Ваші права</h3>
-<ul>
-  <li>Ви можете видалити дані, видаливши застосунок</li>
-</ul>
-
-<h3>8. Контакти</h3>
-<p>your-email@example.com</p>
-
-<p><strong>olarchenko.bb@gmail.com</strong></p>
-
+    <aside>
+      <h2>Запитання та запити щодо приватності</h2>
+      <p>Щоб отримати доступ до персональних даних чи їхню копію, виправити або видалити дані, обмежити їх обробку чи повідомити про проблему з даними дитини, напишіть розробнику My Baby Firsts на <a href="mailto:olarchenko.bb@gmail.com">olarchenko.bb@gmail.com</a>. Ми можемо попросити підтвердити вашу особу. Не надсилайте паролі чи приватні фото.</p>
+    </aside>
+    <p>Ми публікуватимемо зміни на цій сторінці із зазначенням дати оновлення. Дивіться також <a href="https://oksy888.github.io/privacy-policy-baby-firsts/terms.html#uk">Умови використання</a>.</p>
+    <p class="back"><a href="#top">На початок сторінки ↑</a></p>
+  </article>
+</main>
 </body>
 </html>
